@@ -1,0 +1,14 @@
+timestamp,zone,battery_pct,description
+2026-12-30 00:00:00,outside_gate,80,Person standing near the gate
+2026-12-30 00:00:00,guard_post,80,Guard standing at the booth
+2026-12-30 00:01:00,outside_gate,79,Person still standing near the gate
+2026-12-30 00:01:00,guard_post,79,Guard standing at the booth
+2026-12-30 09:00:00,outside_gate,95,Blue pickup truck arrives at the gate
+2026-12-30 09:00:10,loading_bay,95,Blue pickup truck drives to the ramp
+2026-12-30 12:05:00,outside_gate,90,Person standing near the gate
+2026-12-30 12:06:00,outside_gate,90,Person still standing near the gate
+2026-12-30 14:30:00,outside_gate,88,Blue pickup truck drives away
+2026-12-30 15:10:00,outside_gate,86,Blue pickup truck arrives at the gate
+2026-12-30 15:10:10,loading_bay,86,Blue pickup truck drives to the ramp
+2026-12-30 16:00:00,parking,85,Empty yard
+2026-12-30 18:00:00,parking,82,Person lying on the ground

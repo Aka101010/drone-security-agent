@@ -1,0 +1,6 @@
+clip_id,title,file,start_time,time_scale,flight
+C1,Pickup truck enters,Car_enteringthe_gate.mp4,2026-12-28 09:00:00,1,F1
+C2,Pickup truck leaves,Car_comingout_warehouse.mp4,2026-12-28 14:30:00,1,F2
+C3,Person loitering at the gate,person_loetaring.mp4,2026-12-29 00:00:00,10,F3
+C4,Unknown cars on the back road,person_unknown_car.mp4,2026-12-29 00:20:00,10,F3
+C5,Fire at the guard post,fire_sudden.mp4,2026-12-29 00:40:00,1,F3

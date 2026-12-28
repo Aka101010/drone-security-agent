@@ -1,0 +1,11 @@
+{
+  "model": "gemini-3.6-flash",
+  "overall": "The drone security record details a blue pickup truck visiting the warehouse loading bay, loitering and traffic activity at the entrance gate, and a sudden explosion that engulfed the guard post in flames.",
+  "clips": {
+    "C1": "A blue pickup truck enters through the front gate, drives across the parking yard, and stops on the ramp in front of the warehouse loading bay door.",
+    "C2": "The blue pickup truck exits the warehouse loading bay, travels across the parking area, and leaves the facility through the gate.",
+    "C3": "A person in red walks up to the closed gate, stands facing the guard inside, and then turns around and walks away.",
+    "C4": "Vehicles travel along the perimeter road while a guard and a visitor remain standing near the front gate entrance.",
+    "C5": "An explosion erupts at the guard post, engulfing the booth in flames and thick smoke as the guard flees into the parking yard."
+  }
+}

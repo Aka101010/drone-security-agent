@@ -1,0 +1,1876 @@
+{
+  "C1_00": {
+    "summary": "Two vehicles are parked in the parking bays of the warehouse facility.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_01": {
+    "summary": "A blue pickup truck enters the driveway outside the main gate.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "outside_gate",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_02": {
+    "summary": "The blue pickup truck drives through the gate near the guard post.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "guard_post",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_03": {
+    "summary": "The blue pickup truck moves past the entrance area into the parking yard.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "parking",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_04": {
+    "summary": "The blue pickup truck continues driving across the yard toward the warehouse.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "parking",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_05": {
+    "summary": "The blue pickup truck advances further across the parking lot.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "parking",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_06": {
+    "summary": "The blue pickup truck approaches the concrete loading bay ramp.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "parking",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_07": {
+    "summary": "The blue pickup truck starts driving up the loading bay ramp.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "loading_bay",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_08": {
+    "summary": "The blue pickup truck moves closer to the warehouse loading bay door.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "loading_bay",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C1_09": {
+    "summary": "The blue pickup truck stops on the ramp in front of the loading bay door.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "loading_bay",
+        "activity": "stopped",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_00": {
+    "summary": "Two vehicles are parked in the parking lot of the warehouse premises.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_01": {
+    "summary": "A blue pickup truck exits the warehouse loading bay.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "loading_bay",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_02": {
+    "summary": "The blue pickup truck drives down the loading bay ramp into the yard.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "loading_bay",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_03": {
+    "summary": "The pickup truck moves across the central parking yard.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "parking",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_04": {
+    "summary": "The blue pickup truck continues driving across the parking area.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "parking",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_05": {
+    "summary": "The pickup truck advances closer to the exit gate.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "parking",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_06": {
+    "summary": "The pickup truck approaches the guard post entrance.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "parking",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_07": {
+    "summary": "The blue pickup truck reaches the guard post area inside the gate.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "guard_post",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_08": {
+    "summary": "The pickup truck passes through the gate onto the outside driveway.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "outside_gate",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C2_09": {
+    "summary": "The blue pickup truck has fully cleared the gate and is outside the warehouse perimeter.",
+    "objects": [
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "pickup_truck_1",
+        "type": "pickup_truck",
+        "colour": "blue",
+        "zone": "outside_gate",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.6-flash"
+  },
+  "C3_00": {
+    "summary": "A person in red stands outside the entrance gate while a guard stands by the booth inside.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_01": {
+    "summary": "The person in red remains standing outside the gate while the guard stays at the booth.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_02": {
+    "summary": "The person in red starts walking across the driveway towards the front gate.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_03": {
+    "summary": "The person in red continues walking along the driveway approaching the gate.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_04": {
+    "summary": "The person in red advances further towards the gate under the floodlight.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_05": {
+    "summary": "The person in red gets closer to the closed gate.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_06": {
+    "summary": "The person in red arrives directly in front of the gate.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_07": {
+    "summary": "The person in red stands at the gate facing the security guard inside.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_08": {
+    "summary": "The person in red turns and begins walking back away from the gate.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C3_09": {
+    "summary": "The person in red continues walking away from the gate across the driveway.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "red",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.8-flash"
+  },
+  "C4_00": {
+    "summary": "Aerial view shows a warehouse with two parked cars and two people near the gate.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_01": {
+    "summary": "A car appears moving on the perimeter road in the upper background.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_02": {
+    "summary": "The car on the perimeter road continues driving further to the right.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_03": {
+    "summary": "Car 3 progresses further along the perimeter road towards the top left.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_04": {
+    "summary": "Car 3 moves further down the perimeter road.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_05": {
+    "summary": "Car 3 continues travelling along the perimeter road.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_06": {
+    "summary": "Car 3 maintains movement along the perimeter road.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_07": {
+    "summary": "Car 3 is still visible moving on the perimeter road.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_08": {
+    "summary": "Car 3 continues along the perimeter road towards the left exit.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C4_09": {
+    "summary": "Final frame shows the security personnel and parked vehicles unchanged with car 3 still moving.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "black",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "black",
+        "zone": "outside_gate",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_3",
+        "type": "car",
+        "colour": "dark",
+        "zone": "perimeter_road",
+        "activity": "moving",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.5-flash-lite"
+  },
+  "C5_00": {
+    "summary": "Two people are present at the gate and parking area while two cars are parked in the lot.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "dark",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_01": {
+    "summary": "The people and cars remain in their previous positions.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "dark",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "guard_post",
+        "activity": "standing",
+        "role": "guard"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_02": {
+    "summary": "A large fire has erupted at the guard post.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "dark",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "parking",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [
+      {
+        "type": "fire",
+        "zone": "guard_post"
+      }
+    ],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_03": {
+    "summary": "The fire has grown, producing significant smoke at the guard post.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "dark",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "parking",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [
+      {
+        "type": "fire",
+        "zone": "guard_post"
+      },
+      {
+        "type": "smoke",
+        "zone": "guard_post"
+      }
+    ],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_04": {
+    "summary": "The fire continues to burn as the people move away from the guard post.",
+    "objects": [
+      {
+        "track_id": "person_1",
+        "type": "person",
+        "colour": "dark",
+        "zone": "outside_gate",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "parking",
+        "activity": "walking",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [
+      {
+        "type": "fire",
+        "zone": "guard_post"
+      },
+      {
+        "type": "smoke",
+        "zone": "guard_post"
+      }
+    ],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_05": {
+    "summary": "The fire and smoke intensity remain high at the guard post.",
+    "objects": [
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "parking",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [
+      {
+        "type": "fire",
+        "zone": "guard_post"
+      },
+      {
+        "type": "smoke",
+        "zone": "guard_post"
+      }
+    ],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_06": {
+    "summary": "The fire continues to burn while the person in the parking lot stands watching.",
+    "objects": [
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "parking",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [
+      {
+        "type": "fire",
+        "zone": "guard_post"
+      },
+      {
+        "type": "smoke",
+        "zone": "guard_post"
+      }
+    ],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_07": {
+    "summary": "Conditions at the guard post remain unchanged with the fire still burning.",
+    "objects": [
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "parking",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [
+      {
+        "type": "fire",
+        "zone": "guard_post"
+      },
+      {
+        "type": "smoke",
+        "zone": "guard_post"
+      }
+    ],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_08": {
+    "summary": "The fire and smoke persist at the guard post location.",
+    "objects": [
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "parking",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [
+      {
+        "type": "fire",
+        "zone": "guard_post"
+      },
+      {
+        "type": "smoke",
+        "zone": "guard_post"
+      }
+    ],
+    "model": "gemini-3.1-flash-lite"
+  },
+  "C5_09": {
+    "summary": "The emergency situation at the guard post continues with no change to the scene.",
+    "objects": [
+      {
+        "track_id": "person_2",
+        "type": "person",
+        "colour": "dark",
+        "zone": "parking",
+        "activity": "standing",
+        "role": "unknown"
+      },
+      {
+        "track_id": "car_1",
+        "type": "car",
+        "colour": "white",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      },
+      {
+        "track_id": "car_2",
+        "type": "car",
+        "colour": "silver",
+        "zone": "parking",
+        "activity": "parked",
+        "role": "none"
+      }
+    ],
+    "hazards": [
+      {
+        "type": "fire",
+        "zone": "guard_post"
+      },
+      {
+        "type": "smoke",
+        "zone": "guard_post"
+      }
+    ],
+    "model": "gemini-3.1-flash-lite"
+  }
+}
