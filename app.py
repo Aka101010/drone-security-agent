@@ -14,7 +14,8 @@ sys.path.insert(0, str(ROOT / "src"))
 import assistant
 import build_index
 import database
-from agent import ZONE_TEXT, SecurityAgent
+import live_checks
+from agent import ACTION, SEVERITY, ZONE_TEXT, SecurityAgent
 from text_frames import parse
 
 MAX_QUESTIONS = 15  # per visitor, because the app is public and shares one API key
@@ -87,9 +88,8 @@ for column, (label, value) in zip(st.columns(4), [
         ("Critical alerts", sum(a["severity"] == "Critical" for a in alerts))]):
     column.metric(label, value, border=True)
 
-names = ["Alerts", "Event log", "Search frames", "Ask the agent", "Try it live"]
-if source == "video":
-    names.insert(1, "Watch clips")
+names = ["Alerts", "Event log", "Search frames", "Ask the agent", "Try it live", "How it works"]
+names.insert(1, "Watch clips" if source == "video" else "Input frames")
 tabs = dict(zip(names, st.tabs(names)))
 
 with tabs["Alerts"]:
@@ -113,6 +113,15 @@ if source == "video":
             "Altitude (m)": f["altitude_m"], "Battery (%)": f["battery_pct"]} for f in in_clip]),
             hide_index=True, height=420)
         right.caption(f"Described by {in_clip[0]['model']}")
+
+else:
+    with tabs["Input frames"]:
+        st.write("The text descriptions and telemetry the agent receives, one frame at a time.")
+        st.dataframe(pd.DataFrame([{
+            "Frame": f"Frame {i}", "Description": f["summary"],
+            "Telemetry": f"Time {f['timestamp'][11:16]}, location: {ZONES[zone].lower()}, battery {f['battery_pct']:.0f}%"}
+            for i, (f, zone) in enumerate(zip(frames.values(), pd.read_csv(DATA / "text_frames.csv")["zone"]), 1)]),
+            hide_index=True)
 
 with tabs["Event log"]:
     st.dataframe(pd.DataFrame([{"Time": nice_time(e["timestamp"]), "Event": e["text"],
@@ -192,5 +201,35 @@ with tabs["Try it live"]:
                      f"Recommended action: {al['action']}")
         if log and not agent.alerts:
             st.success("Logged. No alert needed.")
+
+with tabs["How it works"]:
+    st.subheader("Feature spec")
+    st.write("A warehouse owner cannot watch a drone feed all day. This agent watches it for them, records what "
+             "happens, and tells them when something needs attention.")
+    st.markdown("""
+1. **Understand and remember:** match each frame to its telemetry and use earlier events as context.
+2. **Alert straight away:** give the time, place, reason, severity and a recommended drone action.
+3. **Make the video searchable:** find any frame by time or by object.
+""")
+    st.subheader("Architecture")
+    st.image(str(ROOT / "architecture.png"))
+    st.caption("The AI model describes what it sees. Fixed rules decide what is an alert, so every alert can be explained.")
+    st.subheader("Alert rules")
+    st.table(pd.DataFrame([
+        {"Rule": rule, "Raised when": when, "Severity": SEVERITY[rule], "Recommended action": ACTION[rule]}
+        for rule, when in {
+            "R1": "A person stays outside the gate for 60 seconds or more at night",
+            "R2": "A vehicle stays on the perimeter road for 30 seconds or more at night",
+            "R3": "The same vehicle enters twice in one day",
+            "R4": "Fire, smoke or a person lying on the ground is visible"}.items()]).set_index("Rule"))
+    st.caption("Night is 22:00 to 05:00. Below 25% battery, the action becomes: return to dock.")
+    st.subheader("Behaviour checks")
+    st.write("Runs the real agent on the text frames and compares the result with what should happen.")
+    if st.button("Run the checks", type="primary"):
+        checks = live_checks.run_checks()
+        passed = sum(c[3] for c in checks)
+        (st.success if passed == len(checks) else st.error)(f"{passed} of {len(checks)} checks passed")
+        st.table(pd.DataFrame([{"Check": c, "Expected": e, "Observed": o, "Result": "Pass" if ok else "Fail"}
+                               for c, e, o, ok in checks]).set_index("Check"))
 
 db.close()
